@@ -9,14 +9,14 @@
           "name": "Constellation Carousel",
           "is_open": false,
           "wait_time": 0,
-          "last_updated": "2026-12-11T09:26:26.000Z"
+          "last_updated": "2026-12-12T02:41:24.000Z"
         },
         {
           "id": 14690,
           "name": "Stardust Racers",
           "is_open": false,
           "wait_time": 0,
-          "last_updated": "2026-12-11T09:26:26.000Z"
+          "last_updated": "2026-12-12T02:41:24.000Z"
         }
       ]
     },
@@ -29,21 +29,21 @@
           "name": "Curse of the Werewolf",
           "is_open": false,
           "wait_time": 0,
-          "last_updated": "2026-12-11T09:26:26.000Z"
+          "last_updated": "2026-12-12T02:41:24.000Z"
         },
         {
           "id": 14698,
           "name": "Curse of the Werewolf Single Rider",
           "is_open": true,
           "wait_time": 0,
-          "last_updated": "2026-12-11T03:11:20.000Z"
+          "last_updated": "2026-12-12T00:46:31.000Z"
         },
         {
           "id": 14694,
           "name": "Monsters Unchained: The Frankenstein Experiment",
           "is_open": false,
           "wait_time": 0,
-          "last_updated": "2026-12-11T09:26:26.000Z"
+          "last_updated": "2026-12-12T02:41:24.000Z"
         }
       ]
     },
@@ -56,28 +56,28 @@
           "name": "Dragon Racer's Rally",
           "is_open": false,
           "wait_time": 0,
-          "last_updated": "2026-12-11T09:26:26.000Z"
+          "last_updated": "2026-12-12T02:41:24.000Z"
         },
         {
           "id": 14691,
           "name": "Fyre Drill",
           "is_open": false,
           "wait_time": 0,
-          "last_updated": "2026-12-11T09:26:26.000Z"
+          "last_updated": "2026-12-12T02:41:24.000Z"
         },
         {
           "id": 14695,
           "name": "Hiccup's Wing Gliders",
           "is_open": false,
           "wait_time": 0,
-          "last_updated": "2026-12-11T09:26:26.000Z"
+          "last_updated": "2026-12-12T02:41:24.000Z"
         },
         {
           "id": 14685,
           "name": "Meet Toothless and Friends",
           "is_open": true,
-          "wait_time": 55,
-          "last_updated": "2026-12-11T01:01:37.000Z"
+          "wait_time": 30,
+          "last_updated": "2026-12-12T01:01:23.000Z"
         }
       ]
     },
@@ -90,42 +90,42 @@
           "name": "Bowser Jr. Challenge",
           "is_open": false,
           "wait_time": 0,
-          "last_updated": "2026-12-11T09:26:26.000Z"
+          "last_updated": "2026-12-12T02:41:24.000Z"
         },
         {
           "id": 14683,
           "name": "Mario Kart™: Bowser's Challenge",
           "is_open": false,
           "wait_time": 0,
-          "last_updated": "2026-12-11T09:26:26.000Z"
+          "last_updated": "2026-12-12T02:41:24.000Z"
         },
         {
           "id": 14684,
           "name": "Mario Kart™: Bowser's Challenge Single Rider",
           "is_open": true,
           "wait_time": 0,
-          "last_updated": "2026-12-10T19:41:30.000Z"
+          "last_updated": "2026-12-11T15:56:33.000Z"
         },
         {
           "id": 14686,
           "name": "Mine-Cart Madness™",
           "is_open": false,
           "wait_time": 0,
-          "last_updated": "2026-12-11T09:26:26.000Z"
+          "last_updated": "2026-12-12T02:41:24.000Z"
         },
         {
           "id": 14697,
           "name": "Mine-Cart Madness™ Single Rider",
           "is_open": true,
           "wait_time": 0,
-          "last_updated": "2026-12-11T06:26:29.000Z"
+          "last_updated": "2026-12-12T01:01:23.000Z"
         },
         {
           "id": 14689,
           "name": "Yoshi's Adventure™",
           "is_open": false,
           "wait_time": 0,
-          "last_updated": "2026-12-11T09:26:26.000Z"
+          "last_updated": "2026-12-12T02:41:24.000Z"
         }
       ]
     },
@@ -138,19 +138,19 @@
           "name": "Harry Potter and the Battle at the Ministry™",
           "is_open": false,
           "wait_time": 0,
-          "last_updated": "2026-12-11T09:26:26.000Z"
+          "last_updated": "2026-12-12T02:41:24.000Z"
         },
         {
           "id": 14696,
           "name": "Harry Potter and the Battle at the Ministry™ Single Rider",
           "is_open": true,
           "wait_time": 0,
-          "last_updated": "2026-12-11T01:01:37.000Z"
+          "last_updated": "2026-12-12T00:31:27.000Z"
         }
       ]
     }
   ],
   "rides": [],
-  "generated_at": "2026-12-11T09:30:39.525364Z",
+  "generated_at": "2026-12-12T02:46:13.151336Z",
   "source": "https://queue-times.com/parks/334/queue_times.json"
 }
